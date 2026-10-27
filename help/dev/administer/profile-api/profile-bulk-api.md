@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 5d119ccf18b09b3ba864a69642458597f65c754f
+source-git-commit: 3a1674348a1cb39351051addf8e063efbf0dc9e9
 workflow-type: tm+mt
-source-wordcount: '1313'
-ht-degree: 6%
+source-wordcount: '1336'
+ht-degree: 5%
 ---
 # [!DNL Adobe Target Bulk Profile Update API]
 
@@ -97,7 +97,7 @@ Si fa riferimento a questo file nella chiamata POST ai server [!DNL Target] per 
 >
 >Tutti i nomi e i valori dei parametri devono essere codificati in URL (UTF-8) prima di inviare il batch, inviato con `Content-Type: application/x-www-form-urlencoded`, con il corpo che inizia con `batch=`. I caratteri riservati non codificati vengono letti come sintassi della richiesta anziché come dati, il che può comportare il rifiuto, il troncamento o il danneggiamento del batch.
 >
->Se ricevi una risposta di &quot;Errore imprevisto&quot; senza l&#39;emissione di `batchId`, l&#39;API di aggiornamento del profilo di [Bulk Profile restituisce &quot;Errore imprevisto&quot;](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-24281) per i passaggi di risoluzione dei problemi.
+>Se ricevi una risposta di &quot;Errore imprevisto&quot; senza l&#39;emissione di `batchId`, l&#39;API di aggiornamento del profilo di [Bulk Profile restituisce &quot;Errore imprevisto&quot;](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-24281) per i passaggi di risoluzione dei problemi.
 
 I seguenti caratteri sono comunemente presenti nei valori di profilo, ma hanno un significato speciale nei dati `application/x-www-form-urlencoded`. Se li invii non codificati, la richiesta non riesce o i dati vengono danneggiati senza un errore evidente:
 
@@ -156,9 +156,9 @@ I valori previsti per i campi di stato sono:
 
 | Stato | Dettagli |
 | --- | --- |
-| [!UICONTROL completato] | La richiesta di aggiornamento batch del profilo è stata completata. |
-| [!UICONTROL incompleto] | La richiesta di aggiornamento batch del profilo è ancora in fase di elaborazione e non è stata completata. |
-| [!UICONTROL bloccato] | La richiesta di aggiornamento batch del profilo è bloccata e non è stato possibile completarla. |
+| [!UICONTROL completato] | La richiesta di aggiornamento batch del profilo è stata completata. Non è necessaria alcuna azione. |
+| [!UICONTROL incompleto] | La richiesta di aggiornamento batch del profilo è ancora in fase di elaborazione e non è stata completata. Non è necessaria alcuna azione. |
+| [!UICONTROL bloccato] | La richiesta di aggiornamento batch del profilo è bloccata e non è stato possibile completarla. Se un batch rimane bloccato anche dopo 24 ore dal suo caricamento, devi caricarlo di nuovo. |
 
 ### Risposta URL dettagliata sullo stato del batch
 
