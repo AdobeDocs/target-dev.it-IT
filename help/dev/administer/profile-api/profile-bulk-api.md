@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 5d119ccf18b09b3ba864a69642458597f65c754f
+source-git-commit: 3a1674348a1cb39351051addf8e063efbf0dc9e9
 workflow-type: tm+mt
-source-wordcount: '1313'
-ht-degree: 6%
+source-wordcount: '1336'
+ht-degree: 5%
 ---
 # [!DNL Adobe Target Bulk Profile Update API]
 
@@ -156,9 +156,9 @@ I valori previsti per i campi di stato sono:
 
 | Stato | Dettagli |
 | --- | --- |
-| [!UICONTROL completato] | La richiesta di aggiornamento batch del profilo è stata completata. |
-| [!UICONTROL incompleto] | La richiesta di aggiornamento batch del profilo è ancora in fase di elaborazione e non è stata completata. |
-| [!UICONTROL bloccato] | La richiesta di aggiornamento batch del profilo è bloccata e non è stato possibile completarla. |
+| [!UICONTROL completato] | La richiesta di aggiornamento batch del profilo è stata completata. Non è necessaria alcuna azione. |
+| [!UICONTROL incompleto] | La richiesta di aggiornamento batch del profilo è ancora in fase di elaborazione e non è stata completata. Non è necessaria alcuna azione. |
+| [!UICONTROL bloccato] | La richiesta di aggiornamento batch del profilo è bloccata e non è stato possibile completarla. Se un batch rimane bloccato anche dopo 24 ore dal suo caricamento, devi caricarlo di nuovo. |
 
 ### Risposta URL dettagliata sullo stato del batch
 
