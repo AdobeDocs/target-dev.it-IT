@@ -1,6 +1,6 @@
 ---
 keywords: implementazione, libreria javascript, js, atjs, decisioning sul dispositivo, decisioning sul dispositivo, artefatto della regola, $ 8
-description: Scopri l'artefatto della regola JSON utilizzato da [!UICONTROL decisioning sul dispositivo]].
+description: Scopri l'artefatto della regola JSON utilizzato da [!UICONTROL decisioning sul dispositivo]&rbrack;.
 title: Cos’è l’artefatto della regola JSON nelle decisioni sul dispositivo?
 feature: at.js
 exl-id: 14413ccf-b55e-48a8-a474-4401eb1b50fc
