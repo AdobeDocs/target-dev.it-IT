@@ -7,19 +7,21 @@ exl-id: d05cdd38-ba7c-4f29-a0ef-ae68619e7617
 TQID: https://experienceleague.adobe.com/bzK915y7fvjfZjTkSK2QWHDzmIN9SdAQiEguiUlc-r8
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 216
+source-wordcount: '218'
 ht-degree: 13%
-
 ---
-
 # Attributi del cliente
 
 Gli attributi del cliente ti consentono di caricare i dati del profilo del visitatore tramite FTP in [!DNL Adobe Experience Cloud]. Una volta caricati, utilizzare i dati in [!DNL Adobe Analytics] e [!DNL Adobe Target].
@@ -52,8 +54,8 @@ Richiede l&#39;implementazione di Experience Cloud ID (ECID).
 
 ## Esempi di codice
 
-I dettagli sono disponibili in [Creare un&#39;origine attributo del cliente e caricare il file di dati](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=it).
+I dettagli sono disponibili in [Creare un&#39;origine attributo del cliente e caricare il file di dati](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html).
 
 ### Collegamenti alle informazioni rilevanti
 
-[Crea un&#39;origine attributo del cliente e carica il file di dati](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=it).
+[Crea un&#39;origine attributo del cliente e carica il file di dati](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html).

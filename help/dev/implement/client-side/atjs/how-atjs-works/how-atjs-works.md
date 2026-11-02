@@ -1,42 +1,49 @@
 ---
 keywords: diagramma di sistema, visualizzazione momentanea di altri contenuti, at.js, implementazione, libreria javascript, js, atjs, $ 8
-description: Scopri come funziona la libreria JavaScript at.js di  [!DNL Target]  e i diagrammi di sistema per comprendere il flusso di lavoro durante il caricamento delle pagine.
+description: Scopri come funziona la libreria JavaScript at.js di [!DNL Target], inclusi i diagrammi di sistema, per comprendere il flusso di lavoro durante il caricamento delle pagine.
 title: Come funziona la libreria JavaScript at.js?
 feature: at.js
 exl-id: 9183797c-857b-4b7f-a573-6bb1d583f7b1
 TQID: https://experienceleague.adobe.com/ZyfwRiSeZDL-gFA-3MehXoNO5XhdANPaAmHqDxVeQ-g
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: adee20bd-51f4-461d-b9db-d215f8756eeb
+    internal-label: Audiences
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
+    internal-label: Personalization
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 1220
-ht-degree: 54%
-
+source-wordcount: '1221'
+ht-degree: 52%
 ---
-
 # Funzionamento di at.js
 
 Per implementare [!DNL Adobe Target] sul lato client, devi utilizzare la libreria JavaScript at.js.
 
-In un’implementazione lato client di [!DNL Adobe Target], [!DNL Target] distribuisce le esperienze associate a un’attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Con un’implementazione lato client, puoi utilizzare un editor WYSIWYG (il [Compositore esperienza visivo](https://experienceleague.adobe.com/docs/target/using/experiences/vec/visual-experience-composer.html?lang=it)) o un’interfaccia non visiva (il [Compositore esperienza basato su moduli](https://experienceleague.adobe.com/docs/target/using/experiences/form-experience-composer.html?lang=it)) per creare esperienze di test e personalizzazione.
+In un’implementazione lato client di [!DNL Adobe Target], [!DNL Target] distribuisce le esperienze associate a un’attività direttamente al browser client. Il browser determina quale esperienza visualizzare e la visualizza. Con un’implementazione lato client, puoi utilizzare un editor WYSIWYG (il [Compositore esperienza visivo](https://experienceleague.adobe.com/docs/target/using/experiences/vec/visual-experience-composer.html)) o un’interfaccia non visiva (il [Compositore esperienza basato su moduli](https://experienceleague.adobe.com/docs/target/using/experiences/form-experience-composer.html)) per creare esperienze di test e personalizzazione.
 
 ## Che cos’è at.js?
 
 La libreria at.js è la libreria di implementazione per l&#39;implementazione lato client di [!DNL Adobe Target]. La libreria at.js migliora i tempi di caricamento delle pagine per le implementazioni Web e fornisce migliori opzioni di implementazione per le applicazioni a pagina singola. at.js è la libreria di implementazione consigliata e viene aggiornata frequentemente con nuove funzionalità. È consigliabile che tutti i clienti implementino o eseguano la migrazione alla [versione più recente di at.js](/help/dev/implement/client-side/atjs/target-atjs-versions.md).
 
-Per ulteriori informazioni, consulta [Librerie JavaScript di Target](https://experienceleague.adobe.com/docs/target/using/introduction/how-target-works.html?lang=it#libraries).
+Per ulteriori informazioni, consulta [Librerie JavaScript di Target](https://experienceleague.adobe.com/docs/target/using/introduction/how-target-works.html#libraries).
 
 Nell&#39;implementazione di [!DNL Target] illustrata di seguito, sono implementate le seguenti soluzioni Adobe Experience Cloud: [!DNL Analytics], Target e [!DNL Audience Manager]. Inoltre, sono implementati i seguenti [!DNL Experience Cloud] servizi di base: [!DNL Adobe Experience Platform], [!UICONTROL Tipi di pubblico] e [!UICONTROL Servizio ID visitatore].
 
@@ -89,7 +96,7 @@ at.js 2.x migliora il supporto di Adobe Target per le applicazioni a pagina sing
 
 >[!VIDEO](https://video.tv.adobe.com/v/26250/?quality=12)
 
-Consulta la pagina relativa al [funzionamento di at.js 2.x](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html?lang=it) per ulteriori informazioni.
+Consulta la pagina relativa al [funzionamento di at.js 2.x](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html) per ulteriori informazioni.
 
 ## Diagramma di at.js 1.x
 

@@ -1,27 +1,30 @@
 ---
 keywords: adobe.target.triggerView, triggerView, triggerview, trigger view, at.js, funzioni, funzione, viewName, viewname, nome visualizzazione, adobe.target.triggerView1
-description: Utilizza la funzione adobe.target.triggerView() per la libreria JavaScript at.js di  [!DNL Adobe Target]  per l'utilizzo in applicazioni a pagina singola. (at.js 2.x)
+description: Utilizza la funzione adobe.target.triggerView() per la libreria JavaScript at.js [!DNL Adobe Target] per l’utilizzo in applicazioni a pagina singola (SPA). (at.js 2.x)
 title: Come si utilizza la funzione adobe.target.triggerView()?
 feature: at.js
 exl-id: d6130c56-4e77-4668-ad21-a5b335f8b234
 TQID: https://experienceleague.adobe.com/pBC1GRKG0mxeaZ1hfaByKv2tu-XScrSJfm7lUw-3yKw
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 subfeature_v2:
   - id: fd0ff162-b6d3-4a11-8aeb-e165a01c0f0a
+    internal-label: at.js
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
 source-git-commit: a1af9d2c909d9b3d506dd4875d1bd75149dbf636
 workflow-type: tm+mt
-source-wordcount: 446
+source-wordcount: '447'
 ht-degree: 19%
-
 ---
-
 # adobe.target.triggerView (viewName, options) - at.js 2.x
 
 È possibile chiamare questa funzione a ogni caricamento di una nuova pagina o quando si esegue di nuovo il rendering di un componente di una pagina. Implementare `adobe.target.triggerView()` per le applicazioni a pagina singola per utilizzare il [!UICONTROL Compositore esperienza visivo] per creare [!UICONTROL attività Test A/B] e [!UICONTROL Attività di targeting esperienza] (XT). Se `[!UICONTROL adobe.target.triggerView()]` non è implementato sul sito, non è possibile utilizzare il Compositore esperienza visivo per le applicazioni a pagina singola. Per ulteriori informazioni, consulta [Implementazione di un’applicazione a pagina singola](/help/dev/implement/client-side/atjs/how-to-deployatjs/target-atjs-single-page-application.md).
@@ -83,7 +86,7 @@ adobe.target.getOffers({
 
 ## Esempio: migliore compatibilità per `triggerView()` con l&#39;estensione [!UICONTROL Adobe Visual Editing Helper]
 
-Quando utilizzi l&#39;estensione [Adobe Visual Editing Helper](https://experienceleague.adobe.com/it/docs/target/using/experiences/vec/troubleshoot-composer/visual-editing-helper-extension){target=_blank}, tieni presente quanto segue:
+Quando utilizzi l&#39;estensione [Adobe Visual Editing Helper](https://experienceleague.adobe.com/en/docs/target/using/experiences/vec/troubleshoot-composer/visual-editing-helper-extension){target=_blank}, tieni presente quanto segue:
 
 A causa dei nuovi criteri V3 Manifest di [!DNL Googl]e per le estensioni [!DNL Chrome], l&#39;estensione [!UICONTROL Helper per editing video] deve attendere l&#39;evento `DOMContentLoaded` prima di caricare le librerie [!DNL Target] nel Compositore esperienza visivo. Questo ritardo potrebbe causare l&#39;attivazione della chiamata `triggerView()` da parte delle pagine Web prima che le librerie di authoring siano pronte, con conseguente mancato popolamento della visualizzazione al momento del caricamento.
 
