@@ -1,26 +1,29 @@
 ---
 keywords: implementa, implementa, configura, imposta, parametro di pagina, tomcat, codifica url, attributo di profilo nella pagina, parametro mbox, attributi di profilo nella pagina, attributo di profilo script, API di aggiornamento del profilo bulk, API di aggiornamento di file singolo, attributi del cliente, implement5, implement6, implement7, implement8, implement9, implementing0, implementing1, implementing2, implementing3, implementing4, implementing5, fornitori di dati, provider di dati, provider di dati
-description: Ottieni dati in  [!DNL Target] (parametri di pagina, attributi di profilo, attributi di profilo script, fornitori di dati, API di aggiornamento di profilo singolo e in blocco, attributi del cliente).
+description: Ottieni dati in [!DNL Target] (parametri di pagina, attributi di profilo, attributi di profilo script, fornitori di dati, API di aggiornamento di profilo singolo e in blocco, attributi del cliente).
 title: Come posso inserire dati in Target?
 feature: Implementation
 exl-id: a54e306a-ea8e-4d3f-bc5d-b5895b6b9a84
 TQID: https://experienceleague.adobe.com/pmlPWRHb9tnrdSFm7s5OZ-RRsJJOxw-ntBY5AeswIcM
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
+    internal-label: Target
 feature_v2:
   - id: c93393a4-e558-47e1-992e-c91ed4d480ce
+    internal-label: Implementation
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
+    internal-label: Implementation
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+    internal-label: Privacy
 source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
 workflow-type: tm+mt
-source-wordcount: 377
+source-wordcount: '377'
 ht-degree: 27%
-
 ---
-
 # Panoramica dei metodi
 
 Informazioni sui diversi metodi utilizzabili per immettere i dati in Adobe Target.
