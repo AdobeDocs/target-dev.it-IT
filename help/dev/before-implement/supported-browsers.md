@@ -22,9 +22,9 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 07d73101a14b986fa9b016350c1ddeac0df4fdc2
+source-git-commit: 4d1a60ca866f126520e9a17257adc50114ddd8e7
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '452'
 ht-degree: 19%
 ---
 # Browser supportati
@@ -45,7 +45,7 @@ L&#39;interfaccia [!DNL Target] supporta i seguenti browser e dispositivi:
 | Tipo di dispositivo | Versione del browser |
 |--- |--- |
 | [!DNL Windows] | <ul><li>[!DNL Microsoft Edge]</li><li>[!DNL Google Chrome]</li><li>[!DNL Mozilla Firefox]</li></ul> |
-| [!DNL Mac] | <ul><li>[!DNL Microsoft Edge]</li><li>[!DNL Google Chrome]</li><li>[!DNL Mozilla Firefox]</li></ul> |
+| [!DNL Mac] | <ul><li>[!DNL Microsoft Edge]</li><li>[!DNL Google Chrome]</li><li>[!DNL Mozilla Firefox]</li><li>[!DNL Safari]</li></ul> |
 
 ## Requisiti di editing video
 
@@ -53,7 +53,7 @@ Per poter aprire, creare e visualizzare in anteprima le pagine Web in modo affid
 
 >[!NOTE]
 >
->[!DNL Google Chrome] e [!DNL Microsoft Edge] sono attualmente gli unici browser che supportano la modifica visiva delle pagine Web in [!DNL Adobe Target].
+>[!DNL Google Chrome] e [!DNL Microsoft Edge] sono attualmente gli unici browser che supportano la modifica visiva delle pagine Web in [!DNL Adobe Target]. [!DNL Safari] non supporta Compositore esperienza visivo o Compositore esperienza avanzato.
 
 
 ## Consegna dei contenuti
