@@ -800,6 +800,6 @@ La versione viene inviata come parametro della stringa di query tramite il param
 
 at.js 2.*x* migliora il supporto di Adobe [!DNL Target] per le applicazioni a pagina singola e consente l&#39;integrazione con altre soluzioni Experience Cloud. Questo video spiega come tutti questo elementi funzionano insieme.
 
->[!VIDEO](https://video.tv.adobe.com/v/26250/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507931/?captions=ita&quality=12)
 
 Per ulteriori informazioni, consulta [Informazioni sul funzionamento di at.js 2.*x*](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html?lang=it).

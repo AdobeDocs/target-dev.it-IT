@@ -339,7 +339,7 @@ I video che seguono contengono ulteriori informazioni:
 
 ### Come funziona at.js 2.x
 
->[!VIDEO](https://video.tv.adobe.com/v/26250/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3507931/?captions=ita&quality=12)
 
 Consulta la pagina relativa al [funzionamento di at.js 2.x](https://experienceleague.adobe.com/docs/target-learn/tutorials/implementation/understanding-how-atjs-20-works.html?lang=it) per ulteriori informazioni.
 
