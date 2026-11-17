@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3a1674348a1cb39351051addf8e063efbf0dc9e9
+source-git-commit: 78a2ba4a9668cee9813788f03c81eb68f3a6af07
 workflow-type: tm+mt
-source-wordcount: '1336'
-ht-degree: 5%
+source-wordcount: '1316'
+ht-degree: 6%
 ---
 # [!DNL Adobe Target Bulk Profile Update API]
 
@@ -203,5 +203,3 @@ L’invio di valori vuoti (&quot;&quot;, campi nulli o mancanti) per parametri o
 Questo comportamento si applica sia alla v1 che alla v2 di [!DNL Bulk Profile Update API].
 
 Il tentativo di cancellare o rimuovere un attributo inviando un valore vuoto non ha alcun effetto.
-
-Il supporto per la rimozione esplicita degli attributi è pianificato per una versione futura (v3) dell’API, ma non è attualmente disponibile.
